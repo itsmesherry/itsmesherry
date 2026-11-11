@@ -25,14 +25,15 @@
 I spend most of my time on **applied LLMs**: agentic systems, retrieval-augmented generation, and tooling that makes models actually useful. A few things I'm proud of:
 
 - **Production multi-agent voice agents**: an orchestrator plus specialist agents over SIP, handling 10% of live inbound calls at sub-800 ms average latency.
-- **[WebLM](https://weblm.dev)**, a web-to-Markdown API with an open-source Python SDK ([`weblm-python`](https://github.com/WebLM/weblm-python)) that extracts typed structured output into Pydantic models.
+- **[weblm](https://weblm.dev)**, which turns forwarded emails (bookings, orders, receipts, leads) into spreadsheet rows, with an LLM inferring the columns, no templates needed.
+- **[Slopedea](https://slopedea.com)**, the Global AI Slop Index: an open-source ([`slopedea`](https://github.com/itsmesherry/slopedea)) live poll ranking which platforms are drowning in AI slop.
 - **[`claude-audit`](https://github.com/itsmesherry/claude-audit)**, a command-line code auditor: fast static checks, plus an optional audit where Claude investigates the code with read-only tools.
 - **[`llm-ocr`](https://github.com/itsmesherry/llm-ocr)**, which turns PDFs and images into clean Markdown with vision LLMs: Gemini, OpenAI, Claude, or a local model.
 - **[`async-limiter`](https://github.com/itsmesherry/async-limiter)**, an asyncio rate limiter that enforces a concurrency limit and a requests-per-period limit together.
 - **[`titans-unofficial`](https://github.com/itsmesherry/titans-unofficial)**, a from-scratch, unofficial PyTorch implementation of Titans ("Learning to Memorize at Test Time").
 - **[`DocuSenseAI`](https://github.com/itsmesherry/DocuSenseAI)**, a multimodal RAG for pulling answers out of messy documents.
 
-In between, there's usually a bot or a parser being built somewhere, and the occasional upstream contribution, like [Ollama support for OpenVoiceChat](https://github.com/Finity-Alpha/OpenVoiceChat/pull/40) and [an auto-apply fix for freehire](https://github.com/strelov1/freehire/pull/3591).
+In between, there's usually a bot or a parser being built somewhere, plus upstream work like [Ollama support for OpenVoiceChat](https://github.com/Finity-Alpha/OpenVoiceChat/pull/40). Lately that's meant leading [freehire's candidate profile redesign](https://github.com/strelov1/freehire/issues/2130): [11 merged PRs](https://github.com/strelov1/freehire/pulls?q=is%3Apr+author%3Aitsmesherry), from folding eight tabs into four to [one autosave pattern across the profile](https://github.com/strelov1/freehire/issues/3879).
 
 ---
 
