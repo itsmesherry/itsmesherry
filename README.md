@@ -43,7 +43,7 @@ In between, there's usually a bot or a parser being built somewhere, plus upstre
 [![async-limiter on PyPI](https://static.pepy.tech/personalized-badge/async-limiter?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=async-limiter)](https://pepy.tech/projects/async-limiter)
 [![titans-unofficial on PyPI](https://static.pepy.tech/personalized-badge/titans-unofficial?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=titans-unofficial)](https://pepy.tech/projects/titans-unofficial)
 [![ocr-llm on PyPI](https://static.pepy.tech/personalized-badge/ocr-llm?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=ocr-llm)](https://pepy.tech/projects/ocr-llm)
-[![tinytrace-svg on PyPI](https://img.shields.io/pypi/v/tinytrace-svg?label=tinytrace&labelColor=black&color=97ca00)](https://pypi.org/project/tinytrace-svg/)
+[![tinytrace-svg on PyPI](https://static.pepy.tech/personalized-badge/tinytrace-svg?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=tinytrace)](https://pepy.tech/projects/tinytrace-svg)
 [![claude-audit on npm](https://img.shields.io/npm/dt/claude-audit?label=claude-audit&labelColor=black&color=97ca00)](https://www.npmjs.com/package/claude-audit)
 
 ---
