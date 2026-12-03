@@ -27,14 +27,15 @@ I spend most of my time on **applied LLMs**: agentic systems, retrieval-augmente
 - **Production multi-agent voice agents**: an orchestrator plus specialist agents over SIP, handling 10% of live inbound calls at sub-800 ms average latency.
 - **[weblm](https://weblm.dev)**, which turns forwarded emails (bookings, orders, receipts, leads) into spreadsheet rows, with an LLM inferring the columns, no templates needed.
 - **[Slopedea](https://slopedea.com)**, the Global AI Slop Index: an open-source ([`slopedea`](https://github.com/itsmesherry/slopedea)) live poll ranking which platforms are drowning in AI slop.
+- **[`year-in-git`](https://github.com/itsmesherry/year-in-git)**, your GitHub Wrapped as a 30-second video with a soundtrack. One command: `npx year-in-git <username>`.
 - **[`claude-audit`](https://github.com/itsmesherry/claude-audit)**, a command-line code auditor: fast static checks, plus an optional audit where Claude investigates the code with read-only tools.
 - **[`tinytrace`](https://github.com/itsmesherry/tinytrace)**, which converts PNG and JPG images to the best-looking SVG that fits a size budget you choose.
 - **[`llm-ocr`](https://github.com/itsmesherry/llm-ocr)**, which turns PDFs and images into clean Markdown with vision LLMs: Gemini, OpenAI, Claude, or a local model.
 - **[`async-limiter`](https://github.com/itsmesherry/async-limiter)**, an asyncio rate limiter that enforces a concurrency limit and a requests-per-period limit together.
 - **[`titans-unofficial`](https://github.com/itsmesherry/titans-unofficial)**, a from-scratch, unofficial PyTorch implementation of Titans ("Learning to Memorize at Test Time").
-- **[`DocuSenseAI`](https://github.com/itsmesherry/DocuSenseAI)**, a multimodal RAG for pulling answers out of messy documents.
+- **[`siftly`](https://github.com/itsmesherry/siftly)**, a small Python library for multimodal RAG: ask questions across your PDFs, spreadsheets, text files and images, and get answers that cite the file they came from.
 
-In between, there's usually a bot or a parser being built somewhere, plus upstream work like [Ollama support for OpenVoiceChat](https://github.com/Finity-Alpha/OpenVoiceChat/pull/40). Lately that's meant leading [freehire's candidate profile redesign](https://github.com/strelov1/freehire/issues/2130): [11 merged PRs](https://github.com/strelov1/freehire/pulls?q=is%3Apr+author%3Aitsmesherry), from folding eight tabs into four to [one autosave pattern across the profile](https://github.com/strelov1/freehire/issues/3879).
+In between, there's usually a bot or a parser being built somewhere, plus upstream work like [Ollama support for OpenVoiceChat](https://github.com/Finity-Alpha/OpenVoiceChat/pull/40). Lately that's meant leading [freehire's candidate profile redesign](https://github.com/strelov1/freehire/issues/2130): [12 merged PRs](https://github.com/strelov1/freehire/pulls?q=is%3Apr+author%3Aitsmesherry), from folding eight tabs into four to [one autosave pattern across the profile](https://github.com/strelov1/freehire/issues/3879).
 
 ---
 
@@ -45,6 +46,7 @@ In between, there's usually a bot or a parser being built somewhere, plus upstre
 [![ocr-llm on PyPI](https://static.pepy.tech/personalized-badge/ocr-llm?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=ocr-llm)](https://pepy.tech/projects/ocr-llm)
 [![tinytrace-svg on PyPI](https://static.pepy.tech/personalized-badge/tinytrace-svg?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=tinytrace)](https://pepy.tech/projects/tinytrace-svg)
 [![claude-audit on npm](https://img.shields.io/npm/dt/claude-audit?label=claude-audit&labelColor=black&color=97ca00)](https://www.npmjs.com/package/claude-audit)
+[![year-in-git on npm](https://img.shields.io/npm/dt/year-in-git?label=year-in-git&labelColor=black&color=97ca00)](https://www.npmjs.com/package/year-in-git)
 
 ---
 
