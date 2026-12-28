@@ -38,4 +38,4 @@ Downloads so far:
 
 <sub>Mostly Python and TypeScript, with PyTorch, FastAPI, Next.js, PostgreSQL and Docker.</sub>
 
-Always down to talk voice AI, agents, or a good side project. [Say hi](mailto:hello@itsmesherry.com).
+Always down to talk voice AI, agents, or a good side project. Say hi: [hello@itsmesherry.com](mailto:hello@itsmesherry.com)
