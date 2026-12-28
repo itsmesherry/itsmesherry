@@ -48,4 +48,4 @@ Downloads so far:
 
 <sub>Mostly Python and TypeScript, with PyTorch, FastAPI, Next.js, PostgreSQL and Docker.</sub>
 
-**Your turn.** Disagree with something I said? [Tell me](mailto:hello@itsmesherry.com).
+Always down to talk voice AI, agents, or a good side project. [Say hi](mailto:hello@itsmesherry.com).
