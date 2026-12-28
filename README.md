@@ -4,17 +4,7 @@
 
 <h1 align="center">Hi, it's me Sherry 👋</h1>
 
-<p align="center">
-  I build voice AI agents that answer real phone calls, and I say what I think about where AI is going.
-  <br />
-  <em>Curiosity leads my way through life.</em>
-</p>
-
-<p align="center">
-  <a href="https://itsmesherry.com"><b>itsmesherry.com</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/itsmesherry">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:hello@itsmesherry.com">hello@itsmesherry.com</a>
-</p>
+<p align="center">I also say what I think about where AI is going.</p>
 
 ### Things I've built
 
